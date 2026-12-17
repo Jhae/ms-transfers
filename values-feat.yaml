@@ -32,7 +32,7 @@ properties:
   QUARKUS_OIDC_CREDENTIALS_SECRET: "KZMJqQauhuuEEI5XtKmwiaUVYcWnOcAuC88h8sETWCSS0VsWP10zEjP1v1ALUvpluU6Vfhdd7kYRW5Yj0t0Lgt"
   # Kafka
   KAFKA_BOOTSTRAP_SERVERS: kafka-rbac-svc:9092
-  KAFKA_SASL_JAAS_CONFIG: 'org.apache.kafka.common.security.plain.PlainLoginModule required username="ms-accounts" password="contrasena";'
+  KAFKA_SASL_JAAS_CONFIG: 'org.apache.kafka.common.security.plain.PlainLoginModule required username="ms-transfers" password="contrasena";'
   # Schema Registry Avro
   MP_MESSAGING_CONNECTOR_SMALLRYE_KAFKA_SCHEMA_REGISTRY_URL: "http://schema-registry-svc:8081"
   # Telemetria
